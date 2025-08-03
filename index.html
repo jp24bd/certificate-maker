@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Generator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&family=Cinzel+Decorative:wght@700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="top-bar">
+        Certificate Maker App
+    </div>
+    <div class="page-container">
+        <div class="toolbar">
+            <label for="name">Recipient's Name:</label>
+            <input type="text" id="name" value="Md. Mehedi Hasan">
+            <label for="duration">Duration:</label>
+            <input type="text" id="duration" value="15 October 2018 to 15 October 2019">
+            <button id="generate-pdf">Generate PDF</button>
+            <button id="generate-jpeg">Generate JPEG</button>
+        </div>
+
+        <div id="certificate-wrapper">
+            <div id="certificate">
+                <div class="certificate-header">
+                   <!-- Updated PSTU Logo -->
+                    <img src="https://pstu.ac.bd/storage/images/images/1704261659_WhatsApp%20Image%202024-01-02%20at%205.46.49%20PM.jpeg" alt="PSTU Logo" class="logo-left">
+
+
+                    <div class="header-text">
+                        <h1>Certificate of Internship</h1>
+                        <p class="subtitle">This is to certify that</p>
+                    </div>
+
+                    <!-- Updated UNICEF Logo -->
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/UNICEF_Logo.png" alt="UNICEF Logo" class="logo-right">
+                </div>
+
+                <div class="certificate-body">
+                    <p id="recipient-name" class="recipient-name">Md. Mehedi Hasan</p>
+                    <p class="body-text">
+                        a regular student of Faculty of Nutrition and Food Science, has successfully completed his/her
+                        <strong>Internship on Community Nutrition</strong> as an obligatory part of curriculum.
+                    </p>
+                    <p class="body-text">
+                        Supported by UNICEF Bangladesh and Implemented by
+                        Patuakhali Science and Technology University, Patuakhali, Bangladesh.
+                    </p>
+                    <p class="duration-text">
+                        Duration: 15 October 2018 to 15 October 2019
+                    </p>
+                </div>
+
+                <div class="certificate-footer">
+                    <div class="signature">
+                        <!-- Updated Towfique Signature -->
+                        <img src="https://i.imgur.com/gfpDPFG.jpeg" alt="Signature of A H Towfique Ahmed" class="signature-image">
+                        <p class="signature-name">A H Towfique Ahmed</p>
+                        <p class="signature-title">Chief, Barishal Field office</p>
+                        <p class="signature-org">UNICEF Bangladesh</p>
+                    </div>
+                    <div class="signature">
+                        <!-- Updated Harun Signature -->
+                        <img src="https://i.imgur.com/il4XoDZ.jpeg" alt="Signature of Professor Dr. Md. Harun-Or-Rashid" class="signature-image">
+                        <p class="signature-name">Professor Dr. Md. Harun-Or-Rashid</p>
+                        <p class="signature-title">Dean (Additional Charge)</p>
+                        <p class="signature-org">Patuakhali Science and Technology University</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="copyright-footer">
+        Copyright &copy; Ramjan Khan, WhatsApp: 01891966865
+    </div>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
